@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       try {
         const response = await fetch(
-          "https://intelligent-yzi5.onrender.com/send",
+          "https://web-production-dd84e.up.railway.app/psend",
           {
             method: "POST",
             body: formData
